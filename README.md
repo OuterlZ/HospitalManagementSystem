@@ -1,6 +1,6 @@
 ## Testing
 
-I tested the program using different inputs and checked if it worked correctly.
+Tested the program using different inputs and checked if it worked correctly
 
 | Test scenario | Input | Expected result | Actual result |
 |---|---|---|---|
